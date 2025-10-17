@@ -1,5 +1,8 @@
 ## Projeto feito com tecnologias:
 
+- Pages
+https://alisson-7-neres.github.io/IMC-Js/
+
 | Tecnologias  |
  | :-----------  |
  |JavaScript  |
